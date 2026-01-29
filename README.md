@@ -109,14 +109,3 @@ This project demonstrates how **NLP and machine learning** can be applied to rea
 - Deploy the model as an API or interactive dashboard
 - Conduct bias and fairness analysis on model predictions
 
----
-
-## Author
-**Pinkesh Tandel**  
-Data Analyst | NLP & Machine Learning  
-Master of Professional Studies in Analytics – Northeastern University, Vancouver, BC  
-
-I am a data analytics graduate with hands-on experience in data analysis, natural language processing, machine learning, and data visualization. This project demonstrates my ability to apply predictive analytics and NLP techniques to real-world public policy challenges.
-
-- GitHub: https://github.com/yourusername  
-- LinkedIn: https://linkedin.com/in/yourprofile
